@@ -13,12 +13,12 @@
   ],
   "source": {
     "github": "dborth/fceugx",
-    "asset": "FCEUltraGX-Channel-Installer.zip"
+    "asset": "FCEUltraGX-Wii-Channel-Installer.zip"
   },
   "page": "https://github.com/dborth/fceugx",
   "format": "zip",
   "pin": {
-    "tag": "4.0.6",
+    "tag": "4.1.0",
     "sha256": "ff79e86d0469ec2d02d565cc0ea27121541e9ff5d3f90a2b5e73ffce99a7d21b"
   },
   "install": [

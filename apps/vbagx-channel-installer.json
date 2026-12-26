@@ -13,12 +13,12 @@
   ],
   "source": {
     "github": "dborth/vbagx",
-    "asset": "VisualBoyAdvanceGX-Channel-Installer.zip"
+    "asset": "VisualBoyAdvanceGX-Wii-Channel-Installer.zip"
   },
   "page": "https://github.com/dborth/vbagx",
   "format": "zip",
   "pin": {
-    "tag": "3.0.7",
+    "tag": "3.1.0",
     "sha256": "d2a6871d9b1c26e3aa641f4083bf3c9dab1530235680cf51c73dea46f6ed91c7"
   },
   "install": [
