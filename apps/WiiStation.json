@@ -27,8 +27,8 @@
     "wiisxrx"
   ],
   "pin": {
-    "sha256": "b222248679e8289b28cdc6b0360a66dd85cfc08f93770dc2bbd2c954e7484954",
-    "tag": "nightly-2026.11.24-9ae85a5"
+    "tag": "nightly-2026.12.26-5b5b0ed",
+    "sha256": "5faf57616803b7a4e50a1331fec46e92a43deea0743a7c6fd55b71778e95611f"
   },
   "install": [
     {
