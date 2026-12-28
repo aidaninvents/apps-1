@@ -14,7 +14,7 @@
     {"from": "apps/wiitube/", "to": "apps/wiitube/"}
   ],
   "pin": {
-    "tag": "v1.0.6",
-    "sha256": "00e232e416870265f5a8071158ed405b961fbe008e2895c085ae841b28d513e9"
+    "tag": "v1.0.6.2",
+    "sha256": "227cbd7a63f54db3209da4090a7ed38b863f931654c5a3401dafa110bef78411"
   }
 }
