@@ -49,6 +49,7 @@ jobs:
             src/net/applist.cpp
             include/riftwii/applist.hpp
             include/riftwii/jsonreader.hpp
+            include/riftwii/textlines.hpp
           sparse-checkout-cone-mode: false
 
       - name: Build app_list_check

@@ -35,7 +35,7 @@
     "rift64"
   ],
   "pin": {
-    "tag": "rift64-1.2",
-    "sha256": "d27c2e695ed6ac1d255489dc370e6ffc042a448c152d4296de4d1bdc391afc73"
+    "tag": "rift64-1.3",
+    "sha256": "7d18ff11189e935a61de2c051ccdc1f10d8e3eeccadf930744075eb04e7c45e0"
   }
 }
